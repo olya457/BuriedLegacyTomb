@@ -1,4 +1,4 @@
-package com.buriedlegacytomb
+package com.buriedlegacytombsecrets
 
 import android.app.Application
 import com.facebook.react.PackageList
